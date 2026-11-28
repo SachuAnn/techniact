@@ -1,0 +1,13 @@
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+client/.prerender
+server/.data
+artifacts
+.env
+.env.*
+!**/.env.example
+*.log
+.git
+.gitignore

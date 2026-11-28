@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.prerender/
+.env
+.env.*
+!.env.example
+production.env
+database.env
+.data/
+artifacts/
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+/openshift/manifest.yaml
